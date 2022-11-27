@@ -830,3 +830,4 @@ PendleMarketProcessor.bind({
 }).onEventTransfer(async (evt, ctx) => {
   await handleLPTransfer(evt, ctx);
 }).onTimeInterval(async (blk, ctx) => {
+  const timestamp = getUnixTimestamp(ctx.timestamp);

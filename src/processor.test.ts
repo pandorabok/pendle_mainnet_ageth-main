@@ -829,3 +829,4 @@ PendleMarketProcessor.bind({
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
   await handleLPTransfer(evt, ctx);
+}).onTimeInterval(async (blk, ctx) => {

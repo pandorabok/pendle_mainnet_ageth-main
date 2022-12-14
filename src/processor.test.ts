@@ -809,3 +809,5 @@ ERC20Processor.bind({
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
   await handleSYTransfer(evt, ctx);
+})
+

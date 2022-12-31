@@ -791,3 +791,6 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
     ctx.eventLogger.emit("UserHourlyShare", {
       user,
       share: userShares[user],
+      recordedAtTimestamp: timestamp,
+      recordedAtBlock: blockNumber,
+    })

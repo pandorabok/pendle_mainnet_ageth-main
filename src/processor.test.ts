@@ -782,3 +782,5 @@ GLOBAL_CONFIG.execution = {
   sequential: true,
 };
 
+async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestamp: number) {
+  const userShares = getSumShareMapping(

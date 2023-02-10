@@ -753,3 +753,8 @@ ERC20Processor.bind({
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
   await addLpUsers(evt.args.from);
+  await addLpUsers(evt.args.to);
+});
+
+
+ERC20Processor.bind({

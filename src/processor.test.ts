@@ -745,3 +745,4 @@ EQBBaseRewardProcessor.bind({
 }).onEventStaked(async (evt, ctx) => {
   await addLpUsers(evt.args._user);
 })
+

@@ -729,3 +729,8 @@ PendleMarketProcessor.bind({
   const targetedTimestamp = getTargetedTimestamp(timestamp);  
   if (timestamp - targetedTimestamp > 10 * 60) {
     return;
+  }
+  const targetedBlock = await getTargetedBlock(ctx, targetedTimestamp);
+  if (targetedBlock < PENDLE_POOL_ADDRESSES.START_BLOCK) {
+    return;
+  }

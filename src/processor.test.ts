@@ -722,3 +722,4 @@ PendleMarketProcessor.bind({
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Pendle Pool LP",
   network: CONFIG.BLOCKCHAIN
+}).onEventTransfer(async (evt, ctx) => {

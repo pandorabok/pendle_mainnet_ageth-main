@@ -719,3 +719,6 @@ PendleYieldTokenProcessor.bind({
 
 PendleMarketProcessor.bind({
   address: PENDLE_POOL_ADDRESSES.LP,
+  startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
+  name: "Pendle Pool LP",
+  network: CONFIG.BLOCKCHAIN

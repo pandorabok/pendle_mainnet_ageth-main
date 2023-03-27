@@ -716,3 +716,6 @@ PendleYieldTokenProcessor.bind({
 }).onEventTransfer(async (evt, ctx) => {
   await handleYTTransfer(evt, ctx);
 })
+
+PendleMarketProcessor.bind({
+  address: PENDLE_POOL_ADDRESSES.LP,

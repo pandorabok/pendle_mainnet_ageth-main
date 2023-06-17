@@ -646,3 +646,4 @@ ERC20Processor.bind({
   name: "Penpie Receipt Token",
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
+  await addLpUsers(evt.args.from);

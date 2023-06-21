@@ -641,3 +641,4 @@ EQBBaseRewardProcessor.bind({
 })
 
 ERC20Processor.bind({
+  address: PENDLE_POOL_ADDRESSES.PENPIE_RECEIPT_TOKEN,

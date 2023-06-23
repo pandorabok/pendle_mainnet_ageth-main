@@ -637,3 +637,7 @@ EQBBaseRewardProcessor.bind({
   name: "Equilibria Base Reward",
   network: CONFIG.BLOCKCHAIN
 }).onEventStaked(async (evt, ctx) => {
+  await addLpUsers(evt.args._user);
+})
+
+ERC20Processor.bind({

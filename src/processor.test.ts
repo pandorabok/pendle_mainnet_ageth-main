@@ -635,3 +635,5 @@ EQBBaseRewardProcessor.bind({
   address: PENDLE_POOL_ADDRESSES.EQB_STAKING,
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Equilibria Base Reward",
+  network: CONFIG.BLOCKCHAIN
+}).onEventStaked(async (evt, ctx) => {

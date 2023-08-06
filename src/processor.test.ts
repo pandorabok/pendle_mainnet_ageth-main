@@ -592,3 +592,4 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
 }
 
 ERC20Processor.bind({
+  address: PENDLE_POOL_ADDRESSES.SY,

@@ -587,3 +587,8 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
 
   ctx.eventLogger.emit("HourlyUpdateBlock", {
     recordedAtTimestamp: timestamp,
+    recordedAtBlock: blockNumber,
+  })
+}
+
+ERC20Processor.bind({

@@ -583,3 +583,7 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
       recordedAtTimestamp: timestamp,
       recordedAtBlock: blockNumber,
     })
+  }
+
+  ctx.eventLogger.emit("HourlyUpdateBlock", {
+    recordedAtTimestamp: timestamp,

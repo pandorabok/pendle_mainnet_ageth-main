@@ -562,3 +562,5 @@ import { PendleYieldTokenProcessor } from './types/eth/pendleyieldtoken.js'
 import { handleYTTransfer, takeYTSnapshot } from './handlers/YT.js'
 import { PendleMarketProcessor, getPendleMarketContractOnContext } from './types/eth/pendlemarket.js'
 import { addLpUsers, handleLPTransfer, takeLPSnapshot } from './handlers/LP.js'
+import { EQBBaseRewardProcessor } from './types/eth/eqbbasereward.js'
+import { GLOBAL_CONFIG } from "@sentio/runtime";

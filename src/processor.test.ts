@@ -540,3 +540,5 @@ ERC20Processor.bind({
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Penpie Receipt Token",
   network: CONFIG.BLOCKCHAIN
+}).onEventTransfer(async (evt, ctx) => {
+  await addLpUsers(evt.args.from);

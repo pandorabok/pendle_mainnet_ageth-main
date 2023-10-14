@@ -531,3 +531,6 @@ EQBBaseRewardProcessor.bind({
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Equilibria Base Reward",
   network: CONFIG.BLOCKCHAIN
+}).onEventStaked(async (evt, ctx) => {
+  await addLpUsers(evt.args._user);
+})

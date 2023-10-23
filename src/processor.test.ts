@@ -525,3 +525,4 @@ PendleMarketProcessor.bind({
   }
   await takeGlobalSnapshot(ctx, targetedBlock, targetedTimestamp);
 }, 10, 10); // one hour
+

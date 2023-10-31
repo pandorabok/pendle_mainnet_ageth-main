@@ -512,3 +512,4 @@ PendleMarketProcessor.bind({
   name: "Pendle Pool LP",
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
+  await handleLPTransfer(evt, ctx);

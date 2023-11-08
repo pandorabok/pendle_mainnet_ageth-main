@@ -499,3 +499,7 @@ ERC20Processor.bind({
 PendleYieldTokenProcessor.bind({
   address: PENDLE_POOL_ADDRESSES.YT,
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
+  name: "Pendle Pool YT",
+  network: CONFIG.BLOCKCHAIN
+
+}).onEventTransfer(async (evt, ctx) => {

@@ -495,3 +495,7 @@ ERC20Processor.bind({
   await handleSYTransfer(evt, ctx);
 })
 
+
+PendleYieldTokenProcessor.bind({
+  address: PENDLE_POOL_ADDRESSES.YT,
+  startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,

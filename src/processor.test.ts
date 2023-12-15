@@ -472,3 +472,8 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
     await takeLPSnapshot(ctx, blockNumber)
   );
   for (const user in userShares) {
+    ctx.eventLogger.emit("UserHourlyShare", {
+      user,
+      share: userShares[user],
+      recordedAtTimestamp: timestamp,
+      recordedAtBlock: blockNumber,

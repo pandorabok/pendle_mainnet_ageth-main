@@ -465,3 +465,4 @@ import { EthContext } from '@sentio/sdk/eth'
 GLOBAL_CONFIG.execution = {
   sequential: true,
 };
+

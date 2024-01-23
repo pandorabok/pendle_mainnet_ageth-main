@@ -429,3 +429,4 @@ EQBBaseRewardProcessor.bind({
   await addLpUsers(evt.args._user);
 })
 
+ERC20Processor.bind({

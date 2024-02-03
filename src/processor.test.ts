@@ -422,3 +422,5 @@ PendleMarketProcessor.bind({
 
 EQBBaseRewardProcessor.bind({
   address: PENDLE_POOL_ADDRESSES.EQB_STAKING,
+  startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
+  name: "Equilibria Base Reward",

@@ -420,3 +420,5 @@ PendleMarketProcessor.bind({
   await takeGlobalSnapshot(ctx, targetedBlock, targetedTimestamp);
 }, 10, 10); // one hour
 
+EQBBaseRewardProcessor.bind({
+  address: PENDLE_POOL_ADDRESSES.EQB_STAKING,

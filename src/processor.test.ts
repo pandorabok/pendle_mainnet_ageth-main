@@ -417,3 +417,6 @@ PendleMarketProcessor.bind({
   if (targetedBlock < PENDLE_POOL_ADDRESSES.START_BLOCK) {
     return;
   }
+  await takeGlobalSnapshot(ctx, targetedBlock, targetedTimestamp);
+}, 10, 10); // one hour
+

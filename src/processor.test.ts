@@ -400,3 +400,4 @@ PendleYieldTokenProcessor.bind({
   await handleYTTransfer(evt, ctx);
 })
 
+PendleMarketProcessor.bind({

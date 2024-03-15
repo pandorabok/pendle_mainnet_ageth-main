@@ -385,3 +385,7 @@ ERC20Processor.bind({
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Pendle Pool SY",
   network: CONFIG.BLOCKCHAIN
+}).onEventTransfer(async (evt, ctx) => {
+  await handleSYTransfer(evt, ctx);
+})
+

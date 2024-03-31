@@ -364,3 +364,6 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
   const userShares = getSumShareMapping(
     await takeYTSnapshot(ctx, blockNumber),
     await takeLPSnapshot(ctx, blockNumber)
+  );
+  for (const user in userShares) {
+    ctx.eventLogger.emit("UserHourlyShare", {

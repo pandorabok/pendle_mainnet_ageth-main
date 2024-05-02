@@ -324,3 +324,5 @@ EQBBaseRewardProcessor.bind({
   await addLpUsers(evt.args._user);
 })
 
+ERC20Processor.bind({
+  address: PENDLE_POOL_ADDRESSES.PENPIE_RECEIPT_TOKEN,

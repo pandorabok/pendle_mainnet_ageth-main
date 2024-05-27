@@ -295,3 +295,7 @@ PendleYieldTokenProcessor.bind({
   await handleYTTransfer(evt, ctx);
 })
 
+PendleMarketProcessor.bind({
+  address: PENDLE_POOL_ADDRESSES.LP,
+  startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
+  name: "Pendle Pool LP",

@@ -281,3 +281,6 @@ ERC20Processor.bind({
   name: "Pendle Pool SY",
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
+  await handleSYTransfer(evt, ctx);
+})
+

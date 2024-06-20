@@ -272,3 +272,4 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
   ctx.eventLogger.emit("HourlyUpdateBlock", {
     recordedAtTimestamp: timestamp,
     recordedAtBlock: blockNumber,
+  })

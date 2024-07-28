@@ -241,3 +241,5 @@ ERC20Processor.bind({
 
 import { ERC20Processor } from '@sentio/sdk/eth/builtin'
 import { PENDLE_POOL_ADDRESSES, CONFIG, MISC_CONSTS } from './consts.js'
+import { handleSYTransfer, takeSYSnapshot } from './handlers/SY.js'
+import { PendleYieldTokenProcessor } from './types/eth/pendleyieldtoken.js'

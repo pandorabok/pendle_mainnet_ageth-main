@@ -235,3 +235,4 @@ ERC20Processor.bind({
   name: "Stakedao Receipt Token",
   network: CONFIG.BLOCKCHAIN
 }).onEventTransfer(async (evt, ctx) => {
+  await addLpUsers(evt.args.from);

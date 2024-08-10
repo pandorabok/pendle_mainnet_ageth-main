@@ -234,3 +234,4 @@ ERC20Processor.bind({
   startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
   name: "Stakedao Receipt Token",
   network: CONFIG.BLOCKCHAIN
+}).onEventTransfer(async (evt, ctx) => {

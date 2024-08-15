@@ -228,3 +228,6 @@ ERC20Processor.bind({
   await addLpUsers(evt.args.to);
 });
 
+
+ERC20Processor.bind({
+  address: PENDLE_POOL_ADDRESSES.STAKEDAO_RECEIPT_TOKEN,

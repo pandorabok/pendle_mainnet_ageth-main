@@ -226,3 +226,5 @@ ERC20Processor.bind({
 }).onEventTransfer(async (evt, ctx) => {
   await addLpUsers(evt.args.from);
   await addLpUsers(evt.args.to);
+});
+

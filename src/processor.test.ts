@@ -219,3 +219,7 @@ EQBBaseRewardProcessor.bind({
 })
 
 ERC20Processor.bind({
+  address: PENDLE_POOL_ADDRESSES.PENPIE_RECEIPT_TOKEN,
+  startBlock: PENDLE_POOL_ADDRESSES.START_BLOCK,
+  name: "Penpie Receipt Token",
+  network: CONFIG.BLOCKCHAIN

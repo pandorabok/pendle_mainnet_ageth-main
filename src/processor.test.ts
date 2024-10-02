@@ -186,3 +186,4 @@ PendleYieldTokenProcessor.bind({
   network: CONFIG.BLOCKCHAIN
 
 }).onEventTransfer(async (evt, ctx) => {
+  await handleYTTransfer(evt, ctx);

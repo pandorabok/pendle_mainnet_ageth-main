@@ -160,3 +160,4 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
       share: userShares[user],
       recordedAtTimestamp: timestamp,
       recordedAtBlock: blockNumber,
+    })

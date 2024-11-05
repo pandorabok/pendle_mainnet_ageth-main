@@ -154,3 +154,4 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
     await takeYTSnapshot(ctx, blockNumber),
     await takeLPSnapshot(ctx, blockNumber)
   );
+  for (const user in userShares) {

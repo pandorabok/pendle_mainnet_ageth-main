@@ -94,3 +94,5 @@ PendleMarketProcessor.bind({
 }).onTimeInterval(async (blk, ctx) => {
   const timestamp = getUnixTimestamp(ctx.timestamp);
   const targetedTimestamp = getTargetedTimestamp(timestamp);  
+  if (timestamp - targetedTimestamp > 10 * 60) {
+    return;

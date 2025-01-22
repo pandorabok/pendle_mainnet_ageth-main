@@ -93,3 +93,4 @@ PendleMarketProcessor.bind({
   await handleLPTransfer(evt, ctx);
 }).onTimeInterval(async (blk, ctx) => {
   const timestamp = getUnixTimestamp(ctx.timestamp);
+  const targetedTimestamp = getTargetedTimestamp(timestamp);  

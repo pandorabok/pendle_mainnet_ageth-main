@@ -80,3 +80,8 @@ PendleYieldTokenProcessor.bind({
   name: "Pendle Pool YT",
   network: CONFIG.BLOCKCHAIN
 
+}).onEventTransfer(async (evt, ctx) => {
+  await handleYTTransfer(evt, ctx);
+})
+
+PendleMarketProcessor.bind({

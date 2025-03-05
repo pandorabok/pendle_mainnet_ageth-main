@@ -64,3 +64,4 @@ async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestam
   })
 }
 
+ERC20Processor.bind({

@@ -46,3 +46,7 @@ GLOBAL_CONFIG.execution = {
 
 async function takeGlobalSnapshot(ctx: EthContext, blockNumber: number, timestamp: number) {
   const userShares = getSumShareMapping(
+    await takeYTSnapshot(ctx, blockNumber),
+    await takeLPSnapshot(ctx, blockNumber)
+  );
+  for (const user in userShares) {

@@ -28,3 +28,5 @@ describe('Test Processor', () => {
     assert.equal(tokenCounter, 10n)
   })
 })
+import { ERC20Processor } from '@sentio/sdk/eth/builtin'
+import { PENDLE_POOL_ADDRESSES, CONFIG, MISC_CONSTS } from './consts.js'
